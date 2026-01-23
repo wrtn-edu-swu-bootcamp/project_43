@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎬 넷플릭스 애니 뽑기</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 배경 파티클 -->
+    <div class="particles" id="particles"></div>
+    
+    <!-- 메인 컨테이너 -->
+    <div class="container">
+        <!-- 헤더 -->
+        <header class="header">
+            <h1 class="title">
+                <span class="emoji">🎬</span>
+                넷플릭스 애니 뽑기
+                <span class="emoji">📺</span>
+            </h1>
+            <p class="subtitle">오늘 볼 애니메이션을 뽑아보세요!</p>
+        </header>
+
+        <!-- 뽑기 섹션 -->
+        <div class="gacha-container">
+            <div class="gacha-box" id="gachaBox">
+                <!-- 카드들이 JavaScript로 생성됩니다 -->
+            </div>
+            
+            <!-- 뽑기 버튼 -->
+            <button class="draw-button" id="drawButton">
+                <span class="button-icon">🎴</span>
+                <span class="button-text">애니 뽑기</span>
+            </button>
+        </div>
+
+        <!-- 확률 정보 -->
+        <div class="probability-info">
+            <div class="prob-item legendary">
+                <span class="prob-icon">👑</span>
+                <span class="prob-label">지브리 & 명작</span>
+                <span class="prob-value">5%</span>
+            </div>
+            <div class="prob-item epic">
+                <span class="prob-icon">💜</span>
+                <span class="prob-label">인기작</span>
+                <span class="prob-value">15%</span>
+            </div>
+            <div class="prob-item rare">
+                <span class="prob-icon">💙</span>
+                <span class="prob-label">추천작</span>
+                <span class="prob-value">30%</span>
+            </div>
+            <div class="prob-item common">
+                <span class="prob-icon">⚪</span>
+                <span class="prob-label">일반</span>
+                <span class="prob-value">50%</span>
+            </div>
+        </div>
+
+        <!-- 히스토리 섹션 -->
+        <div class="history-section">
+            <h2 class="history-title">📜 최근 뽑은 애니메이션</h2>
+            <div class="history-list" id="historyList">
+                <p class="history-empty">아직 뽑기 기록이 없습니다</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- 결과 모달 -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="resultModal">
+            <div class="modal-content">
+                <div class="result-icon" id="resultIcon">🎁</div>
+                <div class="result-rarity" id="resultRarity">LEGENDARY</div>
+                <div class="result-name" id="resultName">센과 치히로의 행방불명</div>
+                <div class="result-message" id="resultMessage">축하합니다!</div>
+                <button class="modal-button" id="modalButton">확인</button>
+            </div>
+            <!-- 파티클 효과 -->
+            <div class="confetti" id="confetti"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
